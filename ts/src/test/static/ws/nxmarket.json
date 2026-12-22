@@ -9,7 +9,7 @@
                 "input": [
                     "BTC/USDT"
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -104,7 +104,7 @@
                         "ETH/USDT"
                     ]
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -262,7 +262,7 @@
                         "BTC/USDT"
                     ]
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -340,7 +340,7 @@
                 "input": [
                     "BTC/USDT"
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -450,7 +450,7 @@
                         "ETH/USDT"
                     ]
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -521,7 +521,7 @@
                 "input": [
                     "BTC/USDT"
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -767,7 +767,7 @@
                     "BTC/USDT",
                     "1m"
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -883,7 +883,7 @@
                 ],
                 "description": "authenticates, then the balance push",
                 "input": [],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -1015,7 +1015,7 @@
                 "input": [
                     "BTC/USDT"
                 ],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,
@@ -1258,7 +1258,7 @@
                 ],
                 "description": "own trade push",
                 "input": [],
-                "url": "wss://ccxt.nxmarket.com/v1/ws",
+                "url": "wss://api.nxmarket.com/v1/ws",
                 "messages": [
                     {
                         "id": 1,

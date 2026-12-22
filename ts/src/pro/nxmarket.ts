@@ -37,7 +37,7 @@ export default class nxmarket extends nxmarketRest {
             },
             'urls': {
                 'api': {
-                    'ws': 'wss://ccxt.nxmarket.com/v1/ws',
+                    'ws': 'wss://api.nxmarket.com/v1/ws',
                 },
             },
             'options': {
