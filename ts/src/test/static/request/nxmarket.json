@@ -7,7 +7,7 @@
             {
                 "description": "fetch all markets",
                 "method": "fetchMarkets",
-                "url": "https://ccxt.nxmarket.com/v1/markets",
+                "url": "https://api.nxmarket.com/v1/markets",
                 "input": [],
                 "output": null
             }
@@ -16,7 +16,7 @@
             {
                 "description": "fetch all currencies",
                 "method": "fetchCurrencies",
-                "url": "https://ccxt.nxmarket.com/v1/currencies",
+                "url": "https://api.nxmarket.com/v1/currencies",
                 "input": [],
                 "output": null
             }
@@ -25,7 +25,7 @@
             {
                 "description": "ticker by market id",
                 "method": "fetchTicker",
-                "url": "https://ccxt.nxmarket.com/v1/ticker?symbol=BTCUSDT",
+                "url": "https://api.nxmarket.com/v1/ticker?symbol=BTCUSDT",
                 "input": [
                     "BTC/USDT"
                 ],
@@ -36,7 +36,7 @@
             {
                 "description": "tickers for two symbols, comma-separated ids",
                 "method": "fetchTickers",
-                "url": "https://ccxt.nxmarket.com/v1/tickers?symbols=BTCUSDT%2CETHUSDT",
+                "url": "https://api.nxmarket.com/v1/tickers?symbols=BTCUSDT%2CETHUSDT",
                 "input": [
                     [
                         "BTC/USDT",
@@ -48,7 +48,7 @@
             {
                 "description": "tickers for all markets",
                 "method": "fetchTickers",
-                "url": "https://ccxt.nxmarket.com/v1/tickers",
+                "url": "https://api.nxmarket.com/v1/tickers",
                 "input": [],
                 "output": null
             }
@@ -57,7 +57,7 @@
             {
                 "description": "order book with limit",
                 "method": "fetchOrderBook",
-                "url": "https://ccxt.nxmarket.com/v1/order-book?symbol=BTCUSDT&limit=10",
+                "url": "https://api.nxmarket.com/v1/order-book?symbol=BTCUSDT&limit=10",
                 "input": [
                     "BTC/USDT",
                     10
@@ -69,7 +69,7 @@
             {
                 "description": "public trades with since and limit",
                 "method": "fetchTrades",
-                "url": "https://ccxt.nxmarket.com/v1/trades?symbol=BTCUSDT&since=1731400000000&limit=5",
+                "url": "https://api.nxmarket.com/v1/trades?symbol=BTCUSDT&since=1731400000000&limit=5",
                 "input": [
                     "BTC/USDT",
                     1731400000000,
@@ -82,7 +82,7 @@
             {
                 "description": "ohlcv limit is clamped to 1000",
                 "method": "fetchOHLCV",
-                "url": "https://ccxt.nxmarket.com/v1/ohlcv?symbol=BTCUSDT&timeframe=1h&since=1731400000000&limit=1000",
+                "url": "https://api.nxmarket.com/v1/ohlcv?symbol=BTCUSDT&timeframe=1h&since=1731400000000&limit=1000",
                 "input": [
                     "BTC/USDT",
                     "1h",
@@ -94,7 +94,7 @@
             {
                 "description": "ohlcv with until param",
                 "method": "fetchOHLCV",
-                "url": "https://ccxt.nxmarket.com/v1/ohlcv?symbol=BTCUSDT&timeframe=1d&until=1731400000000",
+                "url": "https://api.nxmarket.com/v1/ohlcv?symbol=BTCUSDT&timeframe=1d&until=1731400000000",
                 "input": [
                     "BTC/USDT",
                     "1d",
@@ -111,7 +111,7 @@
             {
                 "description": "trading fees for all markets",
                 "method": "fetchTradingFees",
-                "url": "https://ccxt.nxmarket.com/v1/trading-fees",
+                "url": "https://api.nxmarket.com/v1/trading-fees",
                 "input": [],
                 "output": null
             }
@@ -120,7 +120,7 @@
             {
                 "description": "trading fee for one market",
                 "method": "fetchTradingFee",
-                "url": "https://ccxt.nxmarket.com/v1/trading-fees?symbol=BTCUSDT",
+                "url": "https://api.nxmarket.com/v1/trading-fees?symbol=BTCUSDT",
                 "input": [
                     "BTC/USDT"
                 ],
@@ -131,7 +131,7 @@
             {
                 "description": "spot balance",
                 "method": "fetchBalance",
-                "url": "https://ccxt.nxmarket.com/v1/balance",
+                "url": "https://api.nxmarket.com/v1/balance",
                 "input": [],
                 "output": null
             }
@@ -140,7 +140,7 @@
             {
                 "description": "accounts",
                 "method": "fetchAccounts",
-                "url": "https://ccxt.nxmarket.com/v1/accounts",
+                "url": "https://api.nxmarket.com/v1/accounts",
                 "input": [],
                 "output": null
             }
@@ -149,7 +149,7 @@
             {
                 "description": "limit buy",
                 "method": "createOrder",
-                "url": "https://ccxt.nxmarket.com/v1/orders",
+                "url": "https://api.nxmarket.com/v1/orders",
                 "input": [
                     "BTC/USDT",
                     "limit",
@@ -168,7 +168,7 @@
             {
                 "description": "market sell sends no price",
                 "method": "createOrder",
-                "url": "https://ccxt.nxmarket.com/v1/orders",
+                "url": "https://api.nxmarket.com/v1/orders",
                 "input": [
                     "BTC/USDT",
                     "market",
@@ -185,7 +185,7 @@
             {
                 "description": "account param is nested under params",
                 "method": "createOrder",
-                "url": "https://ccxt.nxmarket.com/v1/orders",
+                "url": "https://api.nxmarket.com/v1/orders",
                 "input": [
                     "ETH/USDT",
                     "limit",
@@ -212,7 +212,7 @@
             {
                 "description": "edit amount and price",
                 "method": "editOrder",
-                "url": "https://ccxt.nxmarket.com/v1/orders/123",
+                "url": "https://api.nxmarket.com/v1/orders/123",
                 "input": [
                     "123",
                     "BTC/USDT",
@@ -234,7 +234,7 @@
             {
                 "description": "cancel by id",
                 "method": "cancelOrder",
-                "url": "https://ccxt.nxmarket.com/v1/orders/123",
+                "url": "https://api.nxmarket.com/v1/orders/123",
                 "input": [
                     "123",
                     "BTC/USDT"
@@ -246,7 +246,7 @@
             {
                 "description": "order by id",
                 "method": "fetchOrder",
-                "url": "https://ccxt.nxmarket.com/v1/orders/123",
+                "url": "https://api.nxmarket.com/v1/orders/123",
                 "input": [
                     "123"
                 ],
@@ -257,7 +257,7 @@
             {
                 "description": "orders with symbol, since and limit",
                 "method": "fetchOrders",
-                "url": "https://ccxt.nxmarket.com/v1/orders?symbol=BTCUSDT&since=1731400000000&limit=10",
+                "url": "https://api.nxmarket.com/v1/orders?symbol=BTCUSDT&since=1731400000000&limit=10",
                 "input": [
                     "BTC/USDT",
                     1731400000000,
@@ -270,7 +270,7 @@
             {
                 "description": "open orders",
                 "method": "fetchOpenOrders",
-                "url": "https://ccxt.nxmarket.com/v1/orders?symbol=BTCUSDT&status=open",
+                "url": "https://api.nxmarket.com/v1/orders?symbol=BTCUSDT&status=open",
                 "input": [
                     "BTC/USDT"
                 ],
@@ -281,7 +281,7 @@
             {
                 "description": "closed orders",
                 "method": "fetchClosedOrders",
-                "url": "https://ccxt.nxmarket.com/v1/orders?status=closed",
+                "url": "https://api.nxmarket.com/v1/orders?status=closed",
                 "input": [],
                 "output": null
             }
@@ -290,7 +290,7 @@
             {
                 "description": "my trades with limit",
                 "method": "fetchMyTrades",
-                "url": "https://ccxt.nxmarket.com/v1/my-trades?symbol=BTCUSDT&limit=20",
+                "url": "https://api.nxmarket.com/v1/my-trades?symbol=BTCUSDT&limit=20",
                 "input": [
                     "BTC/USDT",
                     null,
@@ -303,7 +303,7 @@
             {
                 "description": "deposit address",
                 "method": "fetchDepositAddress",
-                "url": "https://ccxt.nxmarket.com/v1/deposit-address?code=USDT",
+                "url": "https://api.nxmarket.com/v1/deposit-address?code=USDT",
                 "input": [
                     "USDT"
                 ],
@@ -314,7 +314,7 @@
             {
                 "description": "deposits for a currency",
                 "method": "fetchDeposits",
-                "url": "https://ccxt.nxmarket.com/v1/deposits?code=USDT&since=1731400000000&limit=10",
+                "url": "https://api.nxmarket.com/v1/deposits?code=USDT&since=1731400000000&limit=10",
                 "input": [
                     "USDT",
                     1731400000000,
@@ -327,7 +327,7 @@
             {
                 "description": "all withdrawals",
                 "method": "fetchWithdrawals",
-                "url": "https://ccxt.nxmarket.com/v1/withdrawals",
+                "url": "https://api.nxmarket.com/v1/withdrawals",
                 "input": [],
                 "output": null
             }
@@ -336,7 +336,7 @@
             {
                 "description": "deposits and withdrawals",
                 "method": "fetchDepositsWithdrawals",
-                "url": "https://ccxt.nxmarket.com/v1/transactions?code=USDT",
+                "url": "https://api.nxmarket.com/v1/transactions?code=USDT",
                 "input": [
                     "USDT"
                 ],
@@ -347,7 +347,7 @@
             {
                 "description": "ledger for a currency",
                 "method": "fetchLedger",
-                "url": "https://ccxt.nxmarket.com/v1/ledger?code=BTC&since=1731400000000&limit=50",
+                "url": "https://api.nxmarket.com/v1/ledger?code=BTC&since=1731400000000&limit=50",
                 "input": [
                     "BTC",
                     1731400000000,
@@ -360,7 +360,7 @@
             {
                 "description": "withdraw without tag",
                 "method": "withdraw",
-                "url": "https://ccxt.nxmarket.com/v1/withdraw",
+                "url": "https://api.nxmarket.com/v1/withdraw",
                 "input": [
                     "USDT",
                     20,
@@ -375,7 +375,7 @@
             {
                 "description": "withdraw tag goes to the top-level tag field",
                 "method": "withdraw",
-                "url": "https://ccxt.nxmarket.com/v1/withdraw",
+                "url": "https://api.nxmarket.com/v1/withdraw",
                 "input": [
                     "USDT",
                     20,
@@ -396,7 +396,7 @@
             {
                 "description": "internal transfer with idempotent id",
                 "method": "transfer",
-                "url": "https://ccxt.nxmarket.com/v1/transfer",
+                "url": "https://api.nxmarket.com/v1/transfer",
                 "input": [
                     "USDT",
                     10,

@@ -77,7 +77,7 @@ export default class nxmarket extends Exchange {
             'urls': {
                 'logo': '',
                 'api': {
-                    'rest': 'https://ccxt.nxmarket.com',
+                    'rest': 'https://api.nxmarket.com',
                 },
                 'www': 'https://nxmarket.com',
                 'doc': 'https://nxmarket.com/docs',
